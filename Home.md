@@ -1,1 +1,3 @@
-Welcome to the om_ansible wiki!
+# What is OM Ansible?
+
+OM Ansible started as a personal project for learning Ansible in a practical manner on Virtual Machines. This has morphed into a Dockerized solution for creating and provisioning a more complex infrastructure.
