@@ -39,3 +39,10 @@
    ```
    vagrant destroy
    ```
+## Access to UIs <a name="ui-access"></a>
+- Ops Manager UI: http://localhost:8080
+   - User: admin
+   - Password: Password1!
+- S3 minio UI: http://localhost:9000
+   - Access key: minio
+   - Secret key: miniostorage
