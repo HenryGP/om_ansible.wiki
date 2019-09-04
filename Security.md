@@ -1,6 +1,7 @@
 ## Table of contents
 
 1. [HTTPS for Ops Manager server](#https)
+1. [SSL for clients and servers](#ssl)
 1. [LDAP](#ldapconfig)
    * [Database users](#mongodbusers)
    * [Ops Manager Agents](#agentusers)
@@ -18,6 +19,11 @@ By default, the Ops Manager server will be listening to port 8080 using HTTP. To
 The server will be using a certificate named `omserver_server.pem` which is generated in runtime at the moment of provisioning and placed in _/certs_ on the `omserver` container.
 
 When the changes are deployed, Ops Manager will be listening to port 8443 using HTTPS. Accessing locally to your Ops Manager with the browser will be possible through the URL: `https://localhost:8443`.
+
+## SSL for clients and servers <a name="ssl"></a>
+
+SSL certificates are generated in the [ssl-creation.yaml](https://github.com/HenryGP/om_ansible/blob/master/tasks/ssl-creation.yaml) task for clientAuth, serverAuth and both in the case of configuring Replica Sets with clusterAuth x509. 
+All certificates are distributed by the provisioner and placed in the _/certs_ directory of every corresponding host in the infrastructure. 
 
 ## LDAP <a name="ldapconfig"></a>
 
