@@ -6,6 +6,7 @@
    * [Database users](#mongodbusers)
    * [Ops Manager Agents](#agentusers)
    * [Ops Manager users](#omusers)
+1. [KMIP](#kmip)
 
 ## HTTPS for Ops Manager server <a name="https"></a>
 
@@ -49,3 +50,11 @@ When using Docker, om_ansible will provision an additional container with an LDA
 |uid=owner,ou=omusers,dc=tsdocker,dc=com|cn=owners,ou=omgroups,dc=tsdocker,dc=com|
 |uid=reader,ou=omusers,dc=tsdocker,dc=com|cn=readers,ou=omgroups,dc=tsdocker,dc=com|
 |uid=admin,ou=omusers,dc=tsdocker,dc=com|cn=owners,ou=omgroups,dc=tsdocker,dc=com|
+
+## KMIP <a name="kmip"></a>
+The following relevant settings are available for configuring integration with KMIP:
+- Server: kmip listens on default port, 5696
+- CA PEM file: /certs/ca.pem
+- n1 PEM client path: /certs/n1_client.pem
+- n2 PEM client path: /certs/n2_client.pem
+- omserver PEM client path: /certs/omserver_client.pem
