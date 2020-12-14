@@ -55,6 +55,4 @@ When using Docker, om_ansible will provision an additional container with an LDA
 The following relevant settings are available for configuring integration with KMIP:
 - Server: kmip listens on default port, 5696
 - CA PEM file: /certs/ca.pem
-- n1 PEM client path: /certs/n1_client.pem
-- n2 PEM client path: /certs/n2_client.pem
-- omserver PEM client path: /certs/omserver_client.pem
+- kmip client certificate for n1,n2,n3,omserver:  /certs/kmip_client.pem
