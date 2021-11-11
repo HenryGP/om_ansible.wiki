@@ -5,11 +5,11 @@
 
 ## Prerequisites <a name="prerequisites"></a>
 1. [Install Docker Compose](https://docs.docker.com/compose/install/)
-1. **IMPORTANT!** Start the Docker UI and raise the memory limit to at least 4GB. This will avoid any issues with the Ops Manager server particularly. 
+1. **IMPORTANT!** Start the Docker UI and raise the memory limit to at least 8GB. This will avoid any issues with the Ops Manager server particularly. 
    - Click on the Docker icon at the topbar and select `Preferences`:
 
      ![](https://github.com/HenryGP/om_ansible/blob/master/files/docker_menu.png)
-   - Select 'Advanced' and increase the memory limit to *at least* 4GB.
+   - Select 'Advanced' and increase the memory limit to *at least* 8GB.
 
       ![](https://github.com/HenryGP/om_ansible/blob/master/files/docker_resources.png)
   - Click on 'Apply and restart'
