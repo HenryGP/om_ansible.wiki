@@ -11,7 +11,7 @@
      ![](https://github.com/HenryGP/om_ansible/blob/master/files/docker_menu.png)
    - Select 'Advanced' and increase the memory limit to *at least* 4GB.
 
-      ![](https://github.com/HenryGP/om_ansible/blob/master/files/docker_memory.png)
+      ![](https://github.com/HenryGP/om_ansible/blob/master/files/docker_resources.png)
   - Click on 'Apply and restart'
 
 ## Usage with Docker <a name="docker"></a>
