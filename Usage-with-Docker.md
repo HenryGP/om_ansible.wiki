@@ -19,6 +19,10 @@
    ```
    cd ~/om_ansible
    ```
+1. Choose the Ops Manager version to install, the Global Owner name and password and if you want to enable HTTPS:
+   ```
+   vim vars/om-install-vars.yaml
+   ```
 1. Build the images for creating the infrastructure:
    ```
    docker-compose build
