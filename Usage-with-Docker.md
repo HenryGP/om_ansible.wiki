@@ -5,6 +5,10 @@
 
 ## Prerequisites <a name="prerequisites"></a>
 1. [Install Docker Compose](https://docs.docker.com/compose/install/)
+1. (still untested!) If you are using a Mac M1 set the following environment variable in your `~/.profile` file and logout/login your user to apply the change:
+   ```
+   export DOCKER_DEFAULT_PLATFORM=linux/amd64  
+   ```
 1. **IMPORTANT!** Start the Docker UI and raise the memory limit to at least 8GB. This will avoid any issues with the Ops Manager server particularly. 
    - Click on the Docker icon at the topbar and select `Preferences`:
 
