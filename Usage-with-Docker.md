@@ -9,6 +9,7 @@
    ```
    export DOCKER_DEFAULT_PLATFORM=linux/amd64  
    ```
+1. Set "deprecatedCgroupv1": true in  "~/Library/Group Containers/group.com.docker/settings.json". The change will applied when docker desktop image is restarted.
 1. **IMPORTANT!** Start the Docker UI and raise the memory limit to at least 8GB. This will avoid any issues with the Ops Manager server particularly. 
    - Click on the Docker icon at the topbar and select `Preferences`:
 
